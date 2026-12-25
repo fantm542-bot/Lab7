@@ -1,9 +1,12 @@
 #include <iostream>
+#include <windows.h>
 using namespace std;
 
-int main() {
+int main(){
+    SetConsoleCP(65001);
+    SetConsoleOutputCP(65001);
 
-	cout << "This work was made up by AI ";
+    cout << "Hello BRO" << endl;
 
-	return 0;
+    return 0;
 }
